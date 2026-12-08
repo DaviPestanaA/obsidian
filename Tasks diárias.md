@@ -1,0 +1,18 @@
+- [ ] Resolver email drycahugo@gmail.com
+- [ ] Subir distribuicao julia
+- [ ] Entender melhor o Muse
+- [ ] Integrar CRM rayssa
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
