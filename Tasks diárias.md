@@ -1,9 +1,9 @@
-- [ ] Resolver email drycahugo@gmail.com
+- [x] Resolver email drycahugo@gmail.com
 - [ ] Entender melhor o Muse
 - [ ] Integrar CRM rayssa
 - [ ] Subir criativos Cortflex
 - [ ] Subir google ads cortflex
-- [ ] Ir na farmacia comprar cortador de unha
+- [x] Ir na farmacia comprar cortador de unha
 - [ ] Ir na loja trocar a seta
 - [ ] Ir na havan
 - [ ] Ir na naçao textil
