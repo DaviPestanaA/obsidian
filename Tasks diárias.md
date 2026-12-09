@@ -10,7 +10,7 @@
 - [ ] Ir na naçao textil
 - [ ] Configurar Creative studio para cada nicho novo
 - [ ] Fazer seguro
-- [ ] 
+- [ ] Comprar carnes no supermercado
 - [ ] 
 - [ ] 
 - [ ] 
