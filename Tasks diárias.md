@@ -8,7 +8,7 @@
 - [ ] Ir na havan
 - [ ] Ir na naçao textil
 - [ ] Configurar Creative studio para cada nicho novo
-- [ ] Fazer seguro
+- [x] Fazer seguro
 - [ ] Comprar carnes no supermercado
 - [ ] Ver quanto gastamos no lançamento de laura com imposto
 - [ ] 
