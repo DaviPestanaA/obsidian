@@ -9,7 +9,7 @@
 - [ ] Ir na naçao textil
 - [ ] Configurar Creative studio para cada nicho novo
 - [x] Fazer seguro
-- [ ] Comprar carnes no supermercado
+- [x] Comprar carnes no supermercado
 - [ ] Ver quanto gastamos no lançamento de laura com imposto
 - [ ] 
 - [ ] 
