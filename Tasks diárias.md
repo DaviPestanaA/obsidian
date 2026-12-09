@@ -1,5 +1,5 @@
 - [x] Resolver email drycahugo@gmail.com
-- [ ] Entender melhor o Muse
+- [x] Entender melhor o Muse
 - [ ] Integrar CRM rayssa
 - [ ] Subir criativos Cortflex
 - [ ] Subir google ads cortflex
@@ -10,7 +10,7 @@
 - [ ] Configurar Creative studio para cada nicho novo
 - [x] Fazer seguro
 - [x] Comprar carnes no supermercado
-- [ ] Ver quanto gastamos no lançamento de laura com imposto
+- [x] Ver quanto gastamos no lançamento de laura com imposto
 - [ ] 
 - [ ] 
 - [ ] 
