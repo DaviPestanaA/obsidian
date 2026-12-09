@@ -3,9 +3,9 @@
 - [ ] Integrar CRM rayssa
 - [x] Subir criativos Cortflex
 - [ ] Subir google ads cortflex
-- [ ] Ir na loja trocar a seta
-- [ ] Ir na havan
-- [ ] Ir na naçao textil
+- [x] Ir na loja trocar a seta
+- [x] Ir na havan
+- [x] Ir na naçao textil
 - [ ] Configurar Creative studio para cada nicho novo
 - [ ] 
 - [ ] 
