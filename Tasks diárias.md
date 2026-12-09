@@ -2,7 +2,13 @@
 - [ ] Subir distribuicao julia
 - [ ] Entender melhor o Muse
 - [ ] Integrar CRM rayssa
-- [ ] 
+- [ ] Subir criativos Cortflex
+- [ ] Subir google ads cortflex
+- [ ] Ir na farmacia comprar cortador de unha
+- [ ] Ir na loja trocar a seta
+- [ ] Ir na havan
+- [ ] Ir na naçao textil
+- [ ] Configurar Creative studio para cada nicho novo
 - [ ] 
 - [ ] 
 - [ ] 
