@@ -2,7 +2,7 @@
 - [ ] Integrar CRM rayssa - Tentei
 - [ ] Subir google ads cortflex - Tentei
 - [x] Configurar Creative studio para cada nicho novo
-- [ ] Integrar todos os clientes no relatorio - tentei
+- [x] Integrar todos os clientes no relatorio - tentei
 - [ ] 
 - [ ] 
 - [ ] 
