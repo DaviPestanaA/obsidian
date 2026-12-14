@@ -1,7 +1,7 @@
 
 - [ ] Integrar CRM rayssa - Tentar
 - [ ] Subir google ads cortflex - Tentar
-- [ ] Criar sistema com URL de todos os clientes
+- [x] Criar sistema com URL de todos os clientes
 - [ ] Fazer mais criativos de tenis
 - [ ] Testar nichos ainda nao usados
 - [ ] Fazer criativos baseado no que kabelo mandou
@@ -9,7 +9,7 @@
 - [ ] Analisar páginas e estrutura
 - [x] Usar muse pra editar os vídeos (Nao sei quais)
 - [x] Verificar os fluxos dos clientes 
-- [ ] Melhorar o hermes wiser
+- [x] Melhorar o hermes wiser
 - [ ] Subir importaçao para usar no lugar do pop up (estilo 16bits)
 - [ ] 
 - [ ] 
