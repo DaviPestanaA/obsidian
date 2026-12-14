@@ -7,10 +7,10 @@
 - [ ] Fazer criativos baseado no que kabelo mandou
 - [ ] Mandar relatórios pra gabriel
 - [ ] Analisar páginas e estrutura
-- [ ] Usar muse pra editar os vídeos (Nao sei quais)
+- [x] Usar muse pra editar os vídeos (Nao sei quais)
 - [ ] Verificar os fluxos dos clientes 
 - [ ] Melhorar o hermes wiser
-- [ ] 
+- [ ] Subir importaçao para usar no lugar do pop up (estilo 16bits)
 - [ ] 
 - [ ] 
 - [ ] 
