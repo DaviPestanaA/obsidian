@@ -5,7 +5,7 @@
 - [ ] Fazer mais criativos de tenis
 - [ ] Testar nichos ainda nao usados
 - [ ] Fazer criativos baseado no que kabelo mandou
-- [ ] Mandar relatórios pra gabriel
+- [x] Mandar relatórios pra gabriel
 - [ ] Analisar páginas e estrutura
 - [x] Usar muse pra editar os vídeos (Nao sei quais)
 - [ ] Verificar os fluxos dos clientes 
