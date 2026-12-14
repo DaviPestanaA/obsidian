@@ -1,16 +1,15 @@
 
-- [ ] Integrar CRM rayssa - Tentei
-- [ ] Subir google ads cortflex - Tentei
-- [x] Configurar Creative studio para cada nicho novo
-- [x] Integrar todos os clientes no relatorio - tentei
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Integrar CRM rayssa - Tentar
+- [ ] Subir google ads cortflex - Tentar
+- [ ] Criar sistema com URL de todos os clientes
+- [ ] Fazer mais criativos de tenis
+- [ ] Testar nichos ainda nao usados
+- [ ] Fazer criativos baseado no que kabelo mandou
+- [ ] Mandar relatórios pra gabriel
+- [ ] Analisar páginas e estrutura
+- [ ] Usar muse pra editar os vídeos (Nao sei quais)
+- [ ] Verificar os fluxos dos clientes 
+- [ ] Melhorar o hermes wiser
 - [ ] 
 - [ ] 
 - [ ] 
