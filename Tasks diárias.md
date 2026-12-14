@@ -8,7 +8,7 @@
 - [x] Mandar relatórios pra gabriel
 - [ ] Analisar páginas e estrutura
 - [x] Usar muse pra editar os vídeos (Nao sei quais)
-- [ ] Verificar os fluxos dos clientes 
+- [x] Verificar os fluxos dos clientes 
 - [ ] Melhorar o hermes wiser
 - [ ] Subir importaçao para usar no lugar do pop up (estilo 16bits)
 - [ ] 
