@@ -4,6 +4,7 @@
 - [ ] Fazer mais criativos de tenis
 - [ ] Testar nichos ainda nao usados
 - [ ] Analisar páginas e estrutura
-- [ ] Subir toda minha estrutura pro claude
+- [x] Subir toda minha estrutura pro claude
+- [ ] Achar novos vídeos
 - [ ] 
 - [ ] 
