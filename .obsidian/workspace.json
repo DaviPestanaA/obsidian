@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Workspace/Memory/Context/decisions.md",
+                "file": "Tasks diárias.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "decisions"
+              "title": "Tasks diárias"
             }
           }
         ]
@@ -186,10 +186,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "510d02c13182ff10",
+  "active": "099402d0e6edc6ed",
   "lastOpenFiles": [
-    "Workspace/Memory/Context/people.md",
     "Workspace/Memory/Context/decisions.md",
+    "Workspace/Memory/Context/people.md",
     "Soma/Clientes/André/Briefing.md",
     "Soma/Clientes/André/Acessos.md",
     "Soma/Clientes/Gabriela/Briefing.md",
