@@ -3,7 +3,11 @@
 - [ ] Lapidar os agentes que utilizo (por exemplo, o de trafego INA, saber subir e fazer a legenda caso nao tenha, saber fazer novos criativos que funcionam, e saber trackeamento). 
 - [ ] Fazer mais uma vasculhada na biblioteca de anuncios. Utilizar da narracao do Adam, e usar o cta com START. 
 - [ ] Fazer contigencia
-- [ ] a
+- [ ] Testar criativo sem texto
+- [ ] Testar criativo sem cta
+- [ ] Testar criativo sem texto, com texto principal mais forte
+- [ ] testar audio assim https://www.facebook.com/ads/library/?id=2735181223654303
+- [ ] 
 - [ ] a
 - [ ] a
 - [ ] a
