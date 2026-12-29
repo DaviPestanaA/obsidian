@@ -2,11 +2,11 @@
 - [ ] Integrar CRM rayssa - Tentar
 - [ ] Lapidar os agentes que utilizo (por exemplo, o de trafego INA, saber subir e fazer a legenda caso nao tenha, saber fazer novos criativos que funcionam, e saber trackeamento). 
 - [ ] Fazer mais uma vasculhada na biblioteca de anuncios. Utilizar da narracao do Adam, e usar o cta com START. 
-- [ ] Fazer contigencia
-- [ ] Testar criativo sem texto
-- [ ] Testar criativo sem cta
-- [ ] Testar criativo sem texto, com texto principal mais forte
-- [ ] testar audio assim https://www.facebook.com/ads/library/?id=2735181223654303
+- [x] Fazer contigencia
+- [x] Testar criativo sem texto
+- [x] Testar criativo sem cta
+- [x] Testar criativo sem texto, com texto principal mais forte
+- [x] testar audio assim https://www.facebook.com/ads/library/?id=2735181223654303
 - [ ] 
 - [ ] a
 - [ ] a
