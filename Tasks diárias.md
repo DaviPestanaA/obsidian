@@ -1,7 +1,7 @@
 
 - [ ] Integrar CRM rayssa - Tentar
 - [ ] Lapidar os agentes que utilizo (por exemplo, o de trafego INA, saber subir e fazer a legenda caso nao tenha, saber fazer novos criativos que funcionam, e saber trackeamento). 
-- [ ] Fazer mais uma vasculhada na biblioteca de anuncios. Utilizar da narracao do Adam, e usar o cta com START. 
+- [x] Fazer mais uma vasculhada na biblioteca de anuncios. Utilizar da narracao do Adam, e usar o cta com START. 
 - [x] Fazer contigencia
 - [x] Testar criativo sem texto
 - [x] Testar criativo sem cta
